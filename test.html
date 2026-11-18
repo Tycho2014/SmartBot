@@ -632,7 +632,7 @@
     
     function verifyBanPassword() {
         const password = document.getElementById('passwordInput').value;
-        const ADMIN_PASSWORD = "Jimschool10";
+        const ADMIN_PASSWORD = "admin";
         
         if (password === ADMIN_PASSWORD) {
             if (pendingBanUsername) {
@@ -707,7 +707,7 @@
     
     // ========== BERICHTEN OUDER DAN 2 DAGEN VERWIJDEREN ==========
     function cleanOldMessages() {
-        const twoDaysAgo = Date.now() - (2 * 24 * 60 * 60 * 1000);
+        const twoDaysAgo = Date.now() - (356 * 24 * 60 * 60 * 1000);
         
         messagesRef.once('value', (snapshot) => {
             const messages = snapshot.val() || {};
